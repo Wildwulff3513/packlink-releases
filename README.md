@@ -23,7 +23,7 @@
 
 ## What's included
 
-| | |
+| Feature | What it does |
 |---|---|
 | **Live trade alerts** | Long / Short alerts with size and price on every computer in the pack, the moment the trade fills. |
 | **Shared trade journal** | A TradingView screenshot of every entry, add and exit, shared with your pack only. |
