@@ -21,6 +21,13 @@
 
 > **PackLink needs an active license key.** Get one at **[wildwulfftrading.com](https://wildwulfftrading.com)**. Your key and download links are emailed to you right after purchase.
 
+## Watch the walkthrough
+
+<p align="center">
+  <a href="https://youtu.be/3J8JY0D_pl8"><img src="assets/walkthrough-thumbnail.jpg" alt="Watch the PackLink full walkthrough on YouTube (2:45)" width="80%"></a>
+</p>
+<p align="center"><a href="https://youtu.be/3J8JY0D_pl8"><b>▶ Watch on YouTube (2:45)</b></a>: trade alerts, the shared journal, the Strategy Scoreboard and Auto-Copy.</p>
+
 ## What's included
 
 | Feature | What it does |
