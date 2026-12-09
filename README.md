@@ -45,7 +45,8 @@ One download installs everything, on Windows and Mac.
   <img src="assets/scoreboard.jpg" alt="Strategy Scoreboard" width="48%">
 </p>
 <p align="center">
-  <img src="assets/journal.jpg" alt="Shared trade journal" width="80%">
+  <img src="assets/journal-real.jpg" alt="Shared trade journal: a real trade with its entry chart, trade data and notes" width="80%">
+  <br><sub>The shared journal: every trade with its entry and exit charts (real trades)</sub>
 </p>
 
 ## Install in 3 steps
